@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Approval and Rejection App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Software Approval / Rejection</p>
+      <h1>Approval and Rejection App</h1>
+      <p>Select a product type, software house, and process. Mark every task, then click FINISH.</p>
+    </header>
+
+    <section class="panel controls">
+      <label>
+        Product Type
+        <select id="productType">
+          <option value="land">Land-based</option>
+          <option value="online">Online</option>
+        </select>
+      </label>
+
+      <label>
+        Software House
+        <select id="softwareHouse"></select>
+      </label>
+
+      <label>
+        Process
+        <select id="processType">
+          <option value="approve">Approve</option>
+          <option value="reject">Reject</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow" id="workflowLabel">Workflow</p>
+          <h2 id="workflowTitle">Tasks</h2>
+        </div>
+        <span id="progressBadge">0 / 0 done</span>
+      </div>
+
+      <div id="taskList" class="task-list"></div>
+
+      <details id="noteBox" class="note-box">
+        <summary>Note</summary>
+        <div id="noteContent"></div>
+      </details>
+
+      <button id="finishBtn" disabled>FINISH</button>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="section-title">
+        <h2>Finish Output</h2>
+        <button id="copyBtn" type="button">Copy</button>
+      </div>
+      <pre id="resultOutput">Complete all tasks, then click FINISH.</pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
